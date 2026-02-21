@@ -1,0 +1,17 @@
+# Binaries
+solve30
+plotter
+*.o
+*.out
+
+# Data / Output
+points.dat
+*_out.txt
+*_out_old.txt
+
+# OS Files
+.DS_Store
+
+# Temporary/Backup Files
+*копия*
+*.jpeg
